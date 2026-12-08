@@ -41,21 +41,6 @@ Frontend (React) → Backend (Express.js) → Neon PostgreSQL
                  Redis (Optional)
 ```
 
-## 🔧 Configuration
-
-### Backend (.env)
-```env
-DATABASE_URL=postgresql://user:pass@ep-xxx.us-east-1.aws.neon.tech/neondb?sslmode=require
-JWT_SECRET=your-secret-key
-REDIS_URL=redis://localhost:6379
-```
-
-### ML Service (.env)
-```env
-DATABASE_URL=postgresql://user:pass@ep-xxx.us-east-1.aws.neon.tech/neondb?sslmode=require
-BACKEND_URL=http://localhost:3000
-```
-
 ## 🐳 Docker Deployment
 
 ```bash
